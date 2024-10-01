@@ -1,12 +1,12 @@
 ## Creating a Custom Aura
-To create a Custom Aura, simply open global CNPC+ menu by right clicking with the Npc Wand, in the air, and clicking the "Global" bottom right corner. 
+To create a Custom Aura, simply open global CNPC+ menu by right clicking with the Npc Wand, in the air, and clicking the "Global" button in the bottom right corner. 
 ![1000033214](https://github.com/user-attachments/assets/aa90e0e4-b5b2-4e3f-bd32-aa6afe63d49c)
 
-From here you will click on the "Auras" buttom in the bottom right
+From here you will click on the "Auras" button in the bottom right
 ![1000033215](https://github.com/user-attachments/assets/ff59bc19-09b7-4ede-b807-6a68c60d9dee)
 
 Now you will see the space where all your created auras will be stored. From here you will click on the "Add" button in the top right of the menu.
-<Need image here>
+<Need image here >
 
 Once you have added a new aura it will appear in the gray column to the left of the edit buttons. Each new aura will appear as "New", "New_", "New__", and so on, until you set a name for the aura. Once you see the outline you wish to edit in the list, select it and then click edit in the top right. You will then be brought to your next menu
 ![1000033216](https://github.com/user-attachments/assets/07423073-771d-4ba1-9f7b-e47a91b8bf31)
