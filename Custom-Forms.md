@@ -1,6 +1,6 @@
 Custom forms give the creator the ability to make DBC forms for any race with a wide variety of configurations!
 
-##Creating a Custom Form
+## Creating a Custom Form
 To create a Custom form head to the 'Global Tab' within the CNPC Wand. Select 'Forms' 
 ![image](https://github.com/user-attachments/assets/9662880a-93a8-4a02-b093-808ccb01e1b2)
 
