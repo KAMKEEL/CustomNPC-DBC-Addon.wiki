@@ -8,6 +8,8 @@ To create a Custom form head to the 'Global Tab' within the CNPC Wand. Select 'F
 Here we have 4 tabs with a a lot to choose from.
 
 ## General Tab
+![image](https://github.com/user-attachments/assets/b5b2007c-c314-4692-9772-05becdfe76a5)
+
 #### Name
 - **Description:** Name for form in the CNPC wand (Players cannot see this name)
 #### Menu Name
