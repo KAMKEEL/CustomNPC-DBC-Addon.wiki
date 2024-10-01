@@ -8,7 +8,7 @@ From here you will click on the "Auras" buttom in the bottom right
 Now you will see the space where all your created auras will be stored. From here you will click on the "Add" button in the top right of the menu.
 <Need image here>
 
-Once you have added a new aura it will appear in the gray column to the left of the edit buttons. Each new aura will appear as "\New", "\New_", "\New__", and so on, until you set a name for the aura. Once you see the outline you wish to edit in the list, select it and then click edit in the top right. You will then be brought to your next menu
+Once you have added a new aura it will appear in the gray column to the left of the edit buttons. Each new aura will appear as "New", "New_", "New__", and so on, until you set a name for the aura. Once you see the outline you wish to edit in the list, select it and then click edit in the top right. You will then be brought to your next menu
 ![1000033216](https://github.com/user-attachments/assets/07423073-771d-4ba1-9f7b-e47a91b8bf31)
 
 Here you will be able to set all things relating to auras.
