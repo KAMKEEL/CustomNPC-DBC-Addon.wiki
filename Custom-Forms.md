@@ -2,12 +2,14 @@ Custom forms give the creator the ability to make DBC forms for any race with a 
 
 ## Creating a Custom Form
 To create a Custom form head to the 'Global Tab' within the CNPC Wand. Select 'Forms' 
+
 ![image](https://github.com/user-attachments/assets/9662880a-93a8-4a02-b093-808ccb01e1b2)
 
 ## Custom Form Options
 Here we have 4 tabs with a a lot to choose from.
 
-## General Tab
+### General Tab
+
 ![image](https://github.com/user-attachments/assets/b5b2007c-c314-4692-9772-05becdfe76a5)
 
 #### Name
@@ -34,6 +36,7 @@ Here we have 4 tabs with a a lot to choose from.
 - `Arcosian`
 - `All Races`
 You cannot give another race a transformation if they are not the required race set here.
+
 #### Stat multipliers
 - **Description:** You can set a Strength, Dexterity and  Willpower multiplier like current DBC forms have. These numbers will be used in the 'Mastery' Tab later.
 #### Ascend Sound
@@ -42,7 +45,9 @@ You cannot give another race a transformation if they are not the required race 
 - **Description:** Can choose a custom sound file to play when you descend from this form.
 
 #### Display Tab
+
 ![image](https://github.com/user-attachments/assets/0644a4ee-99d6-4664-bedd-fb8815520c0a)
+
 #### Form Size
 - **Description:** Set Size multiplier for the form
 #### Custom Aura
@@ -94,5 +99,5 @@ You cannot give another race a transformation if they are not the required race 
 
 #### Mastery Tab
 
-### Stackable Tab
+#### Stackable Tab
 
