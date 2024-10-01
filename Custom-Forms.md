@@ -42,6 +42,55 @@ You cannot give another race a transformation if they are not the required race 
 - **Description:** Can choose a custom sound file to play when you descend from this form.
 
 #### Display Tab
+![image](https://github.com/user-attachments/assets/0644a4ee-99d6-4664-bedd-fb8815520c0a)
+#### Form Size
+- **Description:** Set Size multiplier for the form
+#### Custom Aura
+- **Description:** Here you can select a `Custom Aura` that you have created.
+#### Aura
+- **Description:** You can set a basic aura color if you `DID NOT` select a custom aura.
+#### Ki bar
+- **Description:** Select a hexcode for kibar color.
+#### Eye
+- **Description:** Select a hexcode for a eye pupil color.
+- **Options:**
+- `Berserk`:Makes Pupils white.
+#### Body
+- **Description:** Select a hexcode for Body region color.
+#### Hair
+- **Description:** Select a hexcode for hair color.
+- `Eyebrows`: Select a hexcode for eyebrow color.
+#### Hair Type
+- **Description:** Input a custom hair code and select the transform state for the HAIR.
+- **Options:**
+- `Base`: Base hair no transformation 
+- `SSJ`: Super Saiyan Hair state.
+- `SSJ2`: Super Saiyan Two hair state.
+- `SSJ3`: Super Saiyan Three hair state.
+- `SSJ4`: Super Saiyan Four Hair state PLUS FUR.
+- `Oozaru`: Will resemble DBC mods Oozaru with configgable hair color.
+- `Raditz`: Raditz hair from the DBC enemy.
+
+#### Fur
+- **Description:** Select a hexcode for fur color.
+#### Body C1
+- **Description:** Select a hexcode for Body C1 Region (Namekian and Arcosian Only).
+#### Body C2
+- **Description:** Select a hexcode for Body C2 Region (Namekian and Arcosian Only).
+#### Body C3
+- **Description:** Select a hexcode for Body C3 Region (Namekian and Arcosian Only).
+#### Arco Mask
+- **Description:** Select if you want the form to have the 5th form mask (Arcosian Only)
+#### Form
+- **Description:** Select different arcosian models for the form
+- **Options:**
+- `First form`: First form model.
+- `Second form`: Second form model.
+- `Third form`: Third Form model.
+- `Final form`: Final Form model.
+- `Ultimate form`: Ultimate form model (5th Form).
+- `Golden form`: Golden form texture for Final form model.
+
 
 #### Mastery Tab
 
