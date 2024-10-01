@@ -1,8 +1,10 @@
 ## Creating Custom Outlines
 To create a Custom Outline, simply open global CNPC+ menu by right clicking with the Npc Wand, in the air, and clicking the "Global" buttom right corner. (This is very similar to creating custom auras)
+
 ![1000033222](https://github.com/user-attachments/assets/37d36d59-8cf3-43f2-8b6e-6cce8b7a0a50)
 
 From here you will click on the "Outlines" bottom in the bottom right
+
 ![1000033223](https://github.com/user-attachments/assets/c7ebc557-e1ee-4e1d-8fef-69cf5cf88ef5)
 
 Now you will see the space where all your created Outlines will be stored. From here you will click on the "Add" button in the top right of the menu.
@@ -21,4 +23,5 @@ Here you will see all things relating to outlines
 - Color Smoothness: The amount of blending that occurs between the set colors 
 - Color Interpolation: Similar to Color Smoothness but inverse
 - Pulsing Speed: The rate at which the animation for the outline flows
+
 ![1000033224](https://github.com/user-attachments/assets/89c39b1a-0dbb-44bc-9f17-d20f2c0999c2)
