@@ -23,7 +23,16 @@ Here we have 4 tabs with a a lot to choose from.
 #### Child Form
 - **Description:** The form you will go into next from your current form.
 #### Race Selection
-- **Description:** You have 7 Options here. Saiyan, Half-Saiyan, All Saiyans, Human, Namekian, Majin, Arcosian and All Races.
+- **Description:** Required Race to use this form. 
+- **Options:**
+- 'Saiyan'
+- 'Half-Saiyan'
+- 'All Saiyans'
+- 'Human'
+- 'Namekian'
+- 'Majin'
+- `Arcosian`
+- 'All Races'
 You cannot give another race a transformation if they are not the required race set here.
 #### Stat multipliers
 - **Description:** You can set a Strength, Dexterity and  Willpower multiplier like current DBC forms have. These numbers will be used in the 'Mastery' Tab later.
