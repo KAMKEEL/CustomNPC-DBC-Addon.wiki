@@ -210,5 +210,40 @@ You cannot give another race a transformation if they are not the required race 
 - `Global Multi`: Use the Multipliers from your servers configs.
 - `Kaioken Tier Multis`: You can set each Kaioken Tiers multiplier.
 
+#### UI Stackable
+- **Description:** Configuration of stacking Ultra Instinct with a custom form.
+- **Options:**
+- `UI Multiplier`: Multiplier gained from using UI and Custom form.
+- `UI Level Ratio`: ???????????????????????????????????????????????????????????????????????????????
+#### GoD Stackable
+- **Description:** Configuration of stacking God of Destruction with a custom form.
+- `GoD Multiplier`: Multiplier gained from using GoD and Custom form.
+#### Mystic Stackable
+- **Description:** Configuration of stacking Mystic with a custom form.
+- `Mystic Multiplier`: Multiplier gained from using mystic and Custom form.
+
+#### Fusion 
+- **Description:** Configuration if you are under the Fusion Status effect.
+- **Options:**
+- `Form`: If you select a form here, whenever you have the status effect you will transform into this form instead.
+
+#### Legendary
+- **Description:** Configuration if you are under the Legendary Status effect.
+- **Options:**
+- `Form`: If you select a form here, whenever you have the status effect you will transform into this form instead.
+- `Config Multi`: Use the mods configuration for status effect multiplier OR set your own.
+
+#### Divine
+- **Description:** Configuration if you are under the Divine Status effect.
+- **Options:**
+- `Form`: If you select a form here, whenever you have the status effect you will transform into this form instead.
+- `Config Multi`: Use the mods configuration for status effect multiplier OR set your own.
+
+#### Majin
+- **Description:** Configuration if you are under the Majin Status effect.
+- **Options:**
+- `Form`: If you select a form here, whenever you have the status effect you will transform into this form instead.
+- `Config Multi`: Use the mods configuration for status effect multiplier OR set your own.
+
 
 
