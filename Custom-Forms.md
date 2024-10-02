@@ -97,7 +97,15 @@ You cannot give another race a transformation if they are not the required race 
 - `Golden form`: Golden form texture for Final form model.
 
 
-#### Mastery Tab
+### Mastery Tab
+- **Description:** Basic configurations at the top.
+- **Options:** 
+- `Max level`: This is the maximum Mastery level your form can reach.
+- `Multi Flat`: This number is the multiplier you have on the form at 0 Mastery Level. You take this number and times it to the value you set in the `General` Tab.
+- `Multi Min/Max`:This number is the multiplier you have on the form at MAX Mastery Level. You take this number and times it to the value you set in the `General` Tab.
+- `Multi Per Level`: This is how much MULTI you gain per mastery level.(If set too high it will NOT overcap your Multi Min/Max
+- `Instant Transform Lvl`: Amount of mastery needed to transform instantly into a form. 
 
-#### Stackable Tab
+
+### Stackable Tab
 
