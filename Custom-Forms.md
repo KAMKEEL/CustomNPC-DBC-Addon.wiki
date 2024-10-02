@@ -191,5 +191,24 @@ You cannot give another race a transformation if they are not the required race 
 - `Min Max`: Multiplier on Movement speed at MAX mastery level.
 - `Per Level`: Amount of multiplier gained per mastery level.
 
+#### Level Gain Settings
+- **Description:** Here you can set up mastery gains on Update, Attack, Damaged and Fire Ki. Exactly like DBC passive mastery.
+
 ### Stackable Tab
+- **Description:** Configurations for if the form is stackable with many other different things.
+
+#### Vanilla Stackable 
+- **Description:** If you can use this form with DBC vanilla forms.
+
+#### Kaioken Stackable
+- **Description:** Configurations for stacking kaioken on a custom form.
+- **Options:**
+- `Kaioken Drain Config`: Here you can set either one universal drain at the top AND toggle Mutiply current form drain ON and configure a multiplier PER KAIOKEN TIER.
+- `Strained Kaioken Multis`: Here you can set the drain multiplier on kaioken in this form while under the 'Strained' status effect.
+
+- `KK Multiplier`: Here you can set a universal drain at the top. 
+- `Global Multi`: Use the Multipliers from your servers configs.
+- `Kaioken Tier Multis`: You can set each Kaioken Tiers multiplier.
+
+
 
