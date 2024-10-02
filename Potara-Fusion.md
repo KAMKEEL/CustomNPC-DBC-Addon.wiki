@@ -12,6 +12,8 @@ The new Potara fusion system is quite simple. You only need the fusion skill and
 ### About the Potara Earrings
 There are 3 unique pairs of Potara earrings and each pair can be configured differently in the server config files (or user config files for single player use). Not only does each one function different according to their configs but they also render separately when worn by players.
 
+Fusing using the Potara will give you the Potara status effect which will show you how long your fusion has remaining, it also gives you a multi boost! (Timers and Multipliers are set per Potara pair in the config files)
+
 #### Potara Earring
 
 ![image](https://github.com/user-attachments/assets/a8c8b981-dbb3-47f9-8c5c-fb02bcae45d3)
