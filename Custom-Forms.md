@@ -106,6 +106,43 @@ You cannot give another race a transformation if they are not the required race 
 - `Multi Per Level`: This is how much MULTI you gain per mastery level.(If set too high it will NOT overcap your Multi Min/Max
 - `Instant Transform Lvl`: Amount of mastery needed to transform instantly into a form. 
 
+#### Linked Mastery
+- **Description:** Allows you to link a custom forms mastery to another custom form OR DBC form.
+
+#### Health Requirement Settings
+- **Options:** 
+- `Requirement`: Required Health to transform/use this form (PERCENTAGE)
+- `Flat Mutli`:Multiplier for the health requirement at 0 mastery.
+- `Min Max`: Multiplier for the health requirement at MAX mastery.
+- `Per Level`: Amount gained per mastery level.
+
+#### Ki Drain Settings
+- **Options:** 
+- `Drain Percent`: Amount drained each time.
+- `Drain Timer`: 
+- `Flat Multi`: Amount to multiply your Drain percent by at 0 mastery.
+- ` Min Max`: Amount to multiply your Drain percent by at MAX mastery.
+- `Per level`: Amount of drain percent gained/reduced per mastery level.
+
+#### Power Point Settings (ARCOSIANS ONLY)
+- **Description:** Configurations for Power Point system.
+- **Options:** 
+- `Enabled`: Toggle on or off
+- `Power Point Bonus`: Multiplier on your form with power points on. 
+- `Bonus at full points`: Multiplier on your form with power points on. At max Power points it will be the full multi and then as they drain the multi gets lower and lower.
+- `Growth`: Amount of power points gained while in this form at below 50%
+
+- `Cost`: Amount of how much Power Points it takes every time.
+- `Flat Multi`: Multiplier on the cost of Power Points at 0 Mastery.
+- `Min max`: Multiplier on the cost of Power Points at MAX mastery.
+- `Per level`: Amount of multi gained/reduced for Power Point cost per mastery level.
+
+#### Absorption Settings (MAJINS ONLY)
+- **Description:** Configurations for Majin Absorption system.
+- **Options:**
+- `Enabled`: Toggle on or off for the form
+- `Absorption Bonus`: 
+
 
 ### Stackable Tab
 
