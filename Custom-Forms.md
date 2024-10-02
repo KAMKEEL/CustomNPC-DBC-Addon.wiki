@@ -141,8 +141,55 @@ You cannot give another race a transformation if they are not the required race 
 - **Description:** Configurations for Majin Absorption system.
 - **Options:**
 - `Enabled`: Toggle on or off for the form
-- `Absorption Bonus`: 
+- `Absorption Bonus`: Multiplier gained from having max absorption points. (FLAT NOT A MULTIPLIER LIKE POWER POINTS)
 
+#### Destroyer Settings
+- **Description:** Configurations for adding DBC God of Destruction Ki to custom forms.
+- **Options:**
+- `Ki Damage Multi`: Multiplier on your ki attacks damage (default lowers it like in DBC)
+- `Flat Multi`: Multiplier on the Ki Damage Multi at 0 Mastery.
+- `Min Max`: Multiplier on the Ki Damage Multi at MAX Mastery.
+- `Per Level`: Multiplier you gain per mastery mastery level. 
+
+#### Heat Settings
+- **Description:** Configurations for Heat bar timer. (Like DBC Ultra Instinct has)
+- **Options:**
+- `Heat Time`: Amount of time it takes to reach maximum heat.
+- `Flat Multi`: Multiplier on Heat time at 0 mastery level.
+- `Min Max`: Multiplier on heat time at MAX mastery level.
+- `Per Level`: Amount of multiplier gained per mastery level. 
+
+#### Pain Settings
+- **Description:** Configurations for Pain settings after maxing heat.
+- **Options:**
+- `Pain Time`: Amount of time you will have Pain status effect after reaching maximum heat.
+- `Flat Multi`: Multiplier on Pain time at 0 mastery level.
+- `Min Max`: Multiplier on Pain time at MAX mastery level.
+- `Per Level`: Amount of multiplier gained per mastery level.
+
+#### Dodge Settings
+- **Description:** Configurations for Dodge.
+- **Options:**
+- `Dodge Chance`: Percent chance of dodging an attack.
+- `Flat Multi`: Multiplier on Dodge at 0 mastery level.
+- `Min Max`: Multiplier on Dodge at MAX mastery level.
+- `Per Level`: Amount of multiplier gained per mastery level.
+
+#### Damage Negation Settings
+- **Description:** Configurations for Damage Negation.
+- **Options:**
+- `Damage Negation`: Percent of how much damage you negate per hit.
+- `Flat Multi`: Multiplier on Damage Negation at 0 mastery level.
+- `Min Max`: Multiplier on Damage Negation at MAX mastery level.
+- `Per Level`: Amount of multiplier gained per mastery level.
+
+#### Movement Speed Settings
+- **Description:** Configurations for Movement Speed.
+- **Options:**
+- `Movement Speed`: Multiplier on your base speed.
+- `Flat Multi`: Multiplier on Movement speed at 0 mastery level.
+- `Min Max`: Multiplier on Movement speed at MAX mastery level.
+- `Per Level`: Amount of multiplier gained per mastery level.
 
 ### Stackable Tab
 
